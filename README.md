@@ -5,7 +5,7 @@ Catch me logging miles outside or locked in with books & code 🎧📖
 
 **Product engineer at Salesforge. Mostly Go on the backend, comfortable across the stack.**<br>
 I like owning things end to end: the idea, the build, and how it runs once people use it.<br>
-I use AI across all of it, from research to testing, and I make the calls.
+I also build my own AI tooling, so more of my time goes into the product.
 
 ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
