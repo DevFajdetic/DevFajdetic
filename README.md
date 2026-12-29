@@ -1,6 +1,6 @@
 <img align="right" src="stack.svg" width="190" alt="Go, PostgreSQL, Elasticsearch, Redis, Laravel, React, Angular, Kubernetes, AWS">
 
-## Hi, I'm Kristijan 👋
+### Hi, I'm Kristijan 👋
 
 Hardworking colleague, elite friend & full-time trail wanderer 🥾✨<br>
 Catch me logging miles outside or locked in with books & code 🎧📖
